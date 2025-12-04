@@ -1,0 +1,106 @@
+.login-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: transparent;
+  padding: 10px;
+}
+
+.login-card {
+  background: white;
+  border-radius: 6px;
+  padding: 20px;
+  margin: 10px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.5);
+  width: 350px;
+  max-width: 100%;
+}
+
+.form-grid {
+  display: grid;
+  grid-template-rows: 1fr 1fr 100px;
+  gap: 0;
+  margin: 20px 20px 10px 20px;
+}
+
+.input-group {
+  display: grid;
+  grid-template-rows: 30px 1fr;
+  margin-bottom: 10px;
+}
+
+.input-label {
+  font-family: 'Roboto', sans-serif;
+  font-size: 18px;
+  text-align: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-input {
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+  padding: 5px;
+  border: 1.5px solid #ccc;
+  border-radius: 0;
+  text-align: center;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.text-input:focus {
+  border-color: #1E90FF;
+}
+
+.button-section {
+  margin-top: 20px;
+  display: grid;
+  grid-template-rows: 40px 1fr;
+  gap: 10px;
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.primary-button {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  background-color: #1E90FF;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  padding: 8px 16px;
+  margin: 0 5px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.primary-button:hover {
+  background-color: #1873CC;
+}
+
+.primary-button:active {
+  transform: scale(0.98);
+}
+
+.cancel-link {
+  font-family: 'Roboto', sans-serif;
+  font-size: 16px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: black;
+  transition: color 0.2s ease;
+}
+
+.cancel-link.hovered,
+.cancel-link:hover {
+  color: red;
+}
