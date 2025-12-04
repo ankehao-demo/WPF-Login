@@ -1,0 +1,29 @@
+/* Import Google Fonts - Roboto and Hind Siliguri */
+@import url('https://fonts.googleapis.com/css2?family=Hind+Siliguri:wght@400;500&family=Roboto:wght@400;500&display=swap');
+
+/* Global styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: 'Roboto', sans-serif;
+  background-color: #f5f5f5;
+}
+
+/* Tooltip styling */
+[title] {
+  position: relative;
+}
+
+/* Responsive design */
+@media screen and (max-width: 400px) {
+  .login-card,
+  .account-info-card {
+    width: 100%;
+    margin: 5px;
+  }
+}

@@ -1,0 +1,58 @@
+<div class="login-container">
+  <div class="login-card">
+    <div class="form-grid">
+      <div class="input-group">
+        <label class="input-label">Username</label>
+        <input
+          type="text"
+          class="text-input"
+          [(ngModel)]="username"
+          maxlength="30"
+          title="Username used to identify the account"
+          placeholder=""
+        />
+      </div>
+
+      <div class="input-group">
+        <label class="input-label">Password</label>
+        <input
+          type="password"
+          class="text-input"
+          [(ngModel)]="password"
+          maxlength="30"
+          title="Password used to access the account"
+          placeholder=""
+        />
+      </div>
+
+      <div class="button-section">
+        <div class="button-row">
+          <button
+            class="primary-button"
+            (click)="onLogin()"
+            title="If given valid account information, logs you into the account corresponding to the given username and password"
+          >
+            LOGIN
+          </button>
+          <button
+            class="primary-button"
+            (click)="onRegister()"
+            title="Creates a new account file for the application in the application's accounts folder"
+          >
+            REGISTER
+          </button>
+        </div>
+        <span
+          class="cancel-link"
+          [class.hovered]="cancelHovered"
+          (mouseenter)="cancelHovered = true"
+          (mouseleave)="cancelHovered = false"
+          (click)="onCancel()"
+          title="Cancels the account login and exits the application"
+        >
+          Cancel
+        </span>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,76 @@
+.account-info-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background-color: #f0f0f0;
+  padding: 10px;
+}
+
+.account-info-card {
+  background: white;
+  border: 1px solid #ccc;
+  width: 300px;
+  max-width: 100%;
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: 70px 1fr;
+  grid-template-rows: 1fr 1fr 40px;
+  gap: 0;
+  margin: 5px;
+}
+
+.label-column {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  padding-right: 5px;
+}
+
+.value-column {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding-left: 5px;
+}
+
+.info-label {
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+}
+
+.info-value {
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+}
+
+.button-row {
+  grid-column: 1 / -1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0;
+  padding: 5px 0;
+}
+
+.action-button {
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  background-color: #1E90FF;
+  color: white;
+  border: none;
+  border-radius: 3px;
+  cursor: pointer;
+  padding: 8px 12px;
+  margin: 5px;
+  transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+.action-button:hover {
+  background-color: #1873CC;
+}
+
+.action-button:active {
+  transform: scale(0.98);
+}

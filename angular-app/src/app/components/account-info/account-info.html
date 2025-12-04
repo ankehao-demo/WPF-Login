@@ -1,0 +1,24 @@
+<div class="account-info-container">
+  <div class="account-info-card">
+    <div class="info-grid">
+      <div class="label-column">
+        <span class="info-label">Name:</span>
+      </div>
+      <div class="value-column">
+        <span class="info-value">{{ username }}</span>
+      </div>
+
+      <div class="label-column">
+        <span class="info-label">Password:</span>
+      </div>
+      <div class="value-column">
+        <span class="info-value">{{ displayPassword }}</span>
+      </div>
+
+      <div class="button-row">
+        <button class="action-button" (click)="closeWindow()">Close</button>
+        <button class="action-button" (click)="showPassword()">Show Password</button>
+      </div>
+    </div>
+  </div>
+</div>
