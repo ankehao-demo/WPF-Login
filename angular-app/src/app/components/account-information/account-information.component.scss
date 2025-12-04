@@ -1,0 +1,41 @@
+.account-info-dialog {
+  min-width: 280px;
+}
+
+.info-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 8px 0;
+}
+
+.info-row {
+  display: flex;
+  align-items: center;
+}
+
+.info-label {
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+  width: 70px;
+  text-align: right;
+  margin-right: 8px;
+}
+
+.info-value {
+  font-family: 'Hind Siliguri', sans-serif;
+  font-size: 14px;
+  flex: 1;
+}
+
+.dialog-button {
+  font-family: 'Roboto', sans-serif;
+  font-size: 12px;
+  border-radius: 3px;
+  margin: 5px;
+}
+
+::ng-deep .mat-mdc-dialog-actions {
+  justify-content: center;
+  padding: 8px 16px 16px;
+}
