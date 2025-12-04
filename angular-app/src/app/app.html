@@ -1,0 +1,44 @@
+<div class="app-container">
+  @if (!isLoggedIn) {
+    <app-login-form
+      (login)="onLogin($event)"
+      (register)="onRegister($event)"
+      (cancel)="onCancel()"
+    />
+  } @else {
+    <div class="main-app">
+      <div class="header">
+        <h1>WPF Login - Angular Migration</h1>
+        <div class="header-actions">
+          <button mat-button (click)="openAccountInfo()">Account</button>
+          <button mat-button (click)="openSettings()">Settings</button>
+          <button mat-button color="warn" (click)="signOut()">Sign Out</button>
+        </div>
+      </div>
+      
+      <div class="content">
+        <p>Welcome, {{ currentUser?.username }}!</p>
+        <p class="info-text">
+          This is a demonstration of the Angular migration of the WPF-Login application.
+          The login form, account information dialog, validation logic, and settings
+          state management have been ported from the original WPF application.
+        </p>
+      </div>
+
+      @if (showSettings) {
+        <div class="settings-panel">
+          <h3>Settings</h3>
+          <div class="setting-item">
+            <span>{{ settingsService.getTopmostDisplayText() }}</span>
+            <button mat-button (click)="toggleTopmost()">Toggle</button>
+          </div>
+          <div class="setting-item">
+            <span>{{ settingsService.getMinToTaskbarDisplayText() }}</span>
+            <button mat-button (click)="toggleMinToTaskbar()">Toggle</button>
+          </div>
+          <button mat-button (click)="showSettings = false">Close Settings</button>
+        </div>
+      }
+    </div>
+  }
+</div>

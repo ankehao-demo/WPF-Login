@@ -1,0 +1,35 @@
+<div class="account-info-dialog">
+  <h2 mat-dialog-title>Account</h2>
+  
+  <mat-dialog-content>
+    <div class="info-grid">
+      <div class="info-row">
+        <span class="info-label">Name:</span>
+        <span class="info-value">{{ data.username }}</span>
+      </div>
+      <div class="info-row">
+        <span class="info-label">Password:</span>
+        <span class="info-value">{{ displayPassword }}</span>
+      </div>
+    </div>
+  </mat-dialog-content>
+
+  <mat-dialog-actions align="center">
+    <button
+      mat-flat-button
+      color="primary"
+      class="dialog-button"
+      (click)="closeDialog()"
+    >
+      Close
+    </button>
+    <button
+      mat-flat-button
+      color="primary"
+      class="dialog-button"
+      (click)="showPassword()"
+    >
+      Show Password
+    </button>
+  </mat-dialog-actions>
+</div>

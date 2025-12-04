@@ -1,0 +1,71 @@
+<div class="login-container">
+  <div class="login-card">
+    <form [formGroup]="loginForm" class="login-form">
+      <div class="form-field-group">
+        <label class="field-label">Username</label>
+        <mat-form-field appearance="outline" class="full-width">
+          <input
+            matInput
+            formControlName="username"
+            maxlength="30"
+            placeholder="Username used to identify the account"
+            matTooltip="Username used to identify the account"
+          />
+          @if (loginForm.get('username')?.touched && loginForm.get('username')?.invalid) {
+            <mat-error>{{ usernameError }}</mat-error>
+          }
+        </mat-form-field>
+      </div>
+
+      <div class="form-field-group">
+        <label class="field-label">Password</label>
+        <mat-form-field appearance="outline" class="full-width">
+          <input
+            matInput
+            type="password"
+            formControlName="password"
+            maxlength="30"
+            placeholder="Password used to access the account"
+            matTooltip="Password used to access the account"
+          />
+          @if (loginForm.get('password')?.touched && loginForm.get('password')?.invalid) {
+            <mat-error>{{ passwordError }}</mat-error>
+          }
+        </mat-form-field>
+      </div>
+
+      <div class="button-group">
+        <button
+          mat-flat-button
+          color="primary"
+          type="button"
+          class="action-button"
+          (click)="onLogin()"
+          matTooltip="If given valid account information, logs you into the account corresponding to the given username and password"
+        >
+          LOGIN
+        </button>
+        <button
+          mat-flat-button
+          color="primary"
+          type="button"
+          class="action-button"
+          (click)="onRegister()"
+          matTooltip="Creates a new account file for the application in the application's accounts folder"
+        >
+          REGISTER
+        </button>
+      </div>
+
+      <div class="cancel-link-container">
+        <span
+          class="cancel-link"
+          (click)="onCancel()"
+          matTooltip="Cancels the account login and exits the application"
+        >
+          Cancel
+        </span>
+      </div>
+    </form>
+  </div>
+</div>
